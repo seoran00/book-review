@@ -11,8 +11,16 @@ export default function useReviewDetail(id) {
     let ignore = false;
 
     async function load() {
-      setLoading(true);
       setError(null);
+
+      // 숫자가 아닌 id(예: abc)는 요청하지 않고 "없음"으로 처리
+      if (!/^\d+$/.test(String(id))) {
+        setReview(null);
+        setLoading(false);
+        return;
+      }
+
+      setLoading(true);
       const { data, error } = await supabase
         .from("reviews")
         .select("*")
