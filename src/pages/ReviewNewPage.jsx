@@ -1,5 +1,6 @@
 import { useNavigate } from "react-router-dom";
 import ReviewForm from "../components/ReviewForm";
+import PageTitle from "../components/PageTitle";
 import useCreateReview from "../hooks/useCreateReview";
 
 export default function ReviewNewPage() {
@@ -15,7 +16,7 @@ export default function ReviewNewPage() {
 
   return (
     <div>
-      <h1>새 리뷰 쓰기</h1>
+      <PageTitle title="새 리뷰 쓰기" />
       <ReviewForm
         onSubmit={handleSubmit}
         submitting={submitting}
