@@ -128,35 +128,26 @@ npm run dev
 - **비동기 상태 표현**: `loading`, `error`, `data` 세 가지 상태로 로딩 / 실패 / 성공 / 빈 화면을 나눠 보여줍니다.
 - **흐름**: 사용자 이벤트(클릭·입력·제출) → 상태 변경 → 렌더링 변화로 이어집니다.
 
-📸 프로젝트 화면 캡처
-1. 리뷰 목록
+@'
 
-!리뷰 목록
+## 📸 배포 사이트 화면 캡처
 
-2. 리뷰 상세
+### 1. 리뷰 목록
+![리뷰 목록](./docs/screenshots/deploy-list.png)
 
-!리뷰 상세
+### 2. 리뷰 상세
+![리뷰 상세](./docs/screenshots/deploy-detail.png)
 
-3. 리뷰 등록
+### 3. 리뷰 등록
+![리뷰 등록](./docs/screenshots/deploy-create.png)
 
-!리뷰 등록
+### 4. 리뷰 수정
+![리뷰 수정](./docs/screenshots/deploy-edit.png)
 
-4. 리뷰 수정
+### 5. 리뷰 삭제
+![리뷰 삭제](./docs/screenshots/deploy-delete.png)
 
-!리뷰 수정
+### 6. 404 페이지
+![404 페이지](./docs/screenshots/deploy-notfound.png)
 
-5. 리뷰 삭제
-
-!리뷰 삭제
-
-6. 404 페이지
-
-!404 페이지
-
-🌐 배포 사이트
-
-https://book-review-indol-three.vercel.app/reviews
-
-💻 GitHub 저장소
-
-https://github.com/seoran00/book-review
+'@ | Add-Content -Path README.md -Encoding utf8
